@@ -38,4 +38,4 @@ jobs:
         run: |
           cd "$PROJECT_DIR"
           gradle assembleDebug
-          echo "APK_PATH=$PROJECT_DIR/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_ENV"- name: Set up Android SDK - name: Install Android SDK packages
+          echo "APK_PATH=$PROJECT_DIR/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_ENV"- name: Set up Android SDK - name: Install Android SDK packages - name: Set up Android SDK
